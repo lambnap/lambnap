@@ -9,7 +9,7 @@ if i dont know you, please interact with caution!
 ![o](IMG_2167.gif)
 
 
-![9](IMG_2351.gif)
-![u](IMG_2349.gif)
+![q](IMG_2358.gif)
+
 
 ![e](IMG_2347.gif)
