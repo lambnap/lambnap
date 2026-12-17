@@ -8,6 +8,7 @@ favorite celebrities: pete wentz, patrick stump, gerard way, ray toro, frank ier
 
 favorite bands/music artists: fall out boy, my chemical romance, panic at the disco, panchiko, the academy is, sleeping with sirens, silverstein, gym class heros, cobra starship, the cure, the smiths, a heartwell ending, jeff buckley, gerard ways solo stuff, patrick stumps solo stuff, pencey prep, frank ieros solo stuff, leathermouth, the young veins, the oval portrait, picture me broken, the brobecks.
 
+
 ![?](IMG_2175.gif)
 ![k](IMG_2173.gif)
 ![o](IMG_2167.gif)
