@@ -14,5 +14,5 @@ favorite bands: fall out boy, my chemical romance, panic at the disco, the acade
 ![k](IMG_2173.gif)
 ![o](IMG_2167.gif)
 
-![6](IMG_2359.gif)
+![6](IMG_2361.png)
 
