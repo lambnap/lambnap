@@ -8,6 +8,8 @@ if i dont know you, please interact with caution!
 ![k](IMG_2173.gif)
 ![o](IMG_2167.gif)
 
-![e](IMG_2347.gif)
+
 ![9](IMG_2351.gif)
 ![u](IMG_2349.gif)
+
+![e](IMG_2347.gif)
