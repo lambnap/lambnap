@@ -1,4 +1,4 @@
-![l){IMG_2162.gif}
+![l)(IMG_2162.gif)
 
 <!--
 **lambnap/lambnap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
