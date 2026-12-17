@@ -4,7 +4,7 @@ my name is travie, i am a minor! my page is a work in progress, so it might be c
 
 if i dont know you, please interact with caution! 
 
-![?](IMG_2171.gif)
+![?](IMG_2175.gif)
 ![k](IMG_2173.gif)
 ![o](IMG_2167.gif)
 
