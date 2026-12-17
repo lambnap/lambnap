@@ -5,7 +5,7 @@ my name is travie, i am a minor! my page is a work in progress, so it might be c
 my favorite characters: squirm, astro, dominik santorski, mr sandman, abel, edward scissorhands, dirk strider, equius zahhak, kobra kid, fun ghoul.
 
 
-favorite bands: fall out boy, my chemical romance, panic at the disco, the academy is, sleeping with sirens, silverstein, the cure,  a heartwell ending, pencey prep, leathermouth, the young veins, the used, pierce the veil.
+favorite bands: fall out boy, my chemical romance, panic at the disco, the academy is, the cure, a heartwell ending, the young veins, the used, pierce the veil.
 
 
 
