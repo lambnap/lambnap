@@ -2,7 +2,7 @@
 
 my name is travie, i am a minor! my page is a work in progress, so it might be changing constantly! 
 
-![a](IMG_2360.png)
+![a](IMG_2361.png)
 
 my favorite characters: squirm, astro, dominik santorski, mr sandman, abel, edward scissorhands, dirk strider, equius zahhak, kobra kid, fun ghoul.
 
