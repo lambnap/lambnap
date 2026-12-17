@@ -10,6 +10,3 @@ if i dont know you, please interact with caution!
 
 ![6](IMG_2359.gif)
 
-![e](IMG_2347.gif)
-![a](IMG_2355.gif)
-![l](IMG_2354.gif)
