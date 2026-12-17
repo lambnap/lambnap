@@ -9,6 +9,7 @@ favorite celebrities: pete wentz, patrick stump, gerard way, ray toro, frank ier
 favorite bands: fall out boy, my chemical romance, panic at the disco, the academy is, sleeping with sirens, silverstein, the cure,  a heartwell ending, pencey prep, leathermouth, the young veins, the used, pierce the veil.
 
 
+
 ![?](IMG_2175.gif)
 ![k](IMG_2173.gif)
 ![o](IMG_2167.gif)
