@@ -6,7 +6,7 @@ my favorite characters: squirm, astro, dominik santorski, mr sandman, abel, edwa
 
 favorite celebrities: pete wentz, patrick stump, gerard way, ray toro, frank iero, brendon urie, ryan ross, william beckett,bert mccracken, travie mccoy, gabe saporta, kellin quinn, robert smith, thom yorke.
 
-favorite bands/music artists: fall out boy, my chemical romance, panic at the disco, panchiko, the academy is, sleeping with sirens, silverstein, gym class heros, cobra starship, the cure, the smiths, a heartwell ending, jeff buckley, gerard ways solo stuff, patrick stumps solo stuff, pencey prep, frank ieros solo stuff, leathermouth, the young veins, the oval portrait, picture me broken, the brobecks.
+favorite bands: fall out boy, my chemical romance, panic at the disco, the academy is, sleeping with sirens, silverstein, the cure,  a heartwell ending, pencey prep, leathermouth, the young veins.
 
 
 ![?](IMG_2175.gif)
