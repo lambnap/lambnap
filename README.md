@@ -1,4 +1,9 @@
 ![l](IMG_2162.gif)
+
+my name is travie, i am a minor! my page is a work in progress, so it might be changing constantly! 
+
+if i dont know you, please interact with caution! 
+
 ![?](IMG_2171.gif)
 <!--
 **lambnap/lambnap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
